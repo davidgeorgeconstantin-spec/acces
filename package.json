@@ -1,0 +1,8 @@
+{
+  "name": "acces",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/auth.test.ts"
+  }
+}
